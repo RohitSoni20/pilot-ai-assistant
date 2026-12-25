@@ -1,0 +1,2 @@
+"use client";
+export default function TokenBudgetMeter({used,limit}:{used:number;limit:number}){const percent=Math.min(100,used/limit*100);return <div className="token-meter" title="Input token budget"><span aria-hidden="true">◌</span><span>{used.toLocaleString()} / {limit.toLocaleString()} tokens</span><span className="token-track"><span className={"token-fill"+(percent>=75?" warn":"")} style={{width:percent+"%"}}/></span></div>;}
